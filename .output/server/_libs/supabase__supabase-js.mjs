@@ -4,7 +4,7 @@ import { t as PostgrestClient } from "./supabase__postgrest-js.mjs";
 import { t as RealtimeClient } from "./supabase__realtime-js+unenv.mjs";
 import { t as StorageClient } from "./@supabase/storage-js+[...].mjs";
 //#region node_modules/@supabase/supabase-js/dist/index.mjs
-var version = "2.110.7";
+var version = "2.110.8";
 var JS_ENV = "";
 var JS_RUNTIME_VERSION;
 if (typeof Deno !== "undefined") {
@@ -862,7 +862,7 @@ var createClient = (supabaseUrl, supabaseKey, options) => {
 	return new SupabaseClient(supabaseUrl, supabaseKey, options);
 };
 function shouldShowDeprecationWarning() {
-	if (typeof window !== "undefined") return false;
+	if (typeof window !== "undefined" || globalThis["Deno"] !== void 0) return false;
 	const _process = globalThis["process"];
 	if (!_process) return false;
 	const processVersion = _process["version"];

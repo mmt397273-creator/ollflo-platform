@@ -1,6 +1,7 @@
 globalThis.__nitro_main__ = import.meta.url;
-import { a as FastResponse, n as HTTPError, r as defineLazyEventHandler, t as H3Core } from "./_libs/h3+rou3+srvx.mjs";
+import { n as HTTPError, r as defineLazyEventHandler, t as H3Core } from "./_libs/h3+rou3+srvx.mjs";
 import { t as HookableCore } from "./_libs/hookable.mjs";
+import { r as FastResponse } from "./_libs/h3-v2+rou3+srvx.mjs";
 //#region #nitro-vite-setup
 function lazyService(loader) {
 	let promise, mod;
@@ -15,124 +16,12 @@ globalThis.__nitro_vite_envs__ = services;
 //#endregion
 //#region #nitro/virtual/public-assets-data
 var public_assets_data_default = {
-	"/favicon-transparent.ico": {
-		"type": "image/vnd.microsoft.icon",
-		"etag": "\"21462-2lkfdVg9q/XogPKnsFy2NigmbRs\"",
-		"mtime": "2026-07-25T01:55:24.575Z",
-		"size": 136290,
-		"path": "../public/favicon-transparent.ico"
-	},
-	"/assets/cadastro--qZ1UdPE.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"4c0-iT19lP+FLUDicPjIexK0Y0tTsEQ\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 1216,
-		"path": "../public/assets/cadastro--qZ1UdPE.js"
-	},
-	"/assets/auth-CUZeJ_lx.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"168-2LE5FlzjpRKy4+yoSmxhNAxN2ls\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 360,
-		"path": "../public/assets/auth-CUZeJ_lx.js"
-	},
-	"/assets/check-DmvchbA2.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"71-vbp6cb0wdkYA8qq10XS0vwgGcQc\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 113,
-		"path": "../public/assets/check-DmvchbA2.js"
-	},
 	"/logo.png": {
 		"type": "image/png",
 		"etag": "\"115ba-tUQGMtuBx3w+RYSz00PgQeMfTec\"",
 		"mtime": "2026-07-25T01:04:57.253Z",
 		"size": 71098,
 		"path": "../public/logo.png"
-	},
-	"/assets/conta-BH8lEt9g.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"cc3-W+h2b+sZ8Knrfgs+c+Evsn/IxXs\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 3267,
-		"path": "../public/assets/conta-BH8lEt9g.js"
-	},
-	"/assets/copy-rXQcUu-i.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"e1-Q1kfKUMfk3VckEk7c3KRdNPXhXA\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 225,
-		"path": "../public/assets/copy-rXQcUu-i.js"
-	},
-	"/assets/criar-avatar-NQQV8DcT.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"116c-5GRJHWUu7JDFpnrAXdpUjq1Jk1s\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 4460,
-		"path": "../public/assets/criar-avatar-NQQV8DcT.js"
-	},
-	"/assets/criar-criativo-BCZu8-7v.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"22f2-N/flV7pIsFXGLiTOjX2dtC+B6lI\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 8946,
-		"path": "../public/assets/criar-criativo-BCZu8-7v.js"
-	},
-	"/assets/criar-roteiro-CEV4DkXg.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"fe5-CY4r7Vt0MG3O4z8+HMNaNWlcFeI\"",
-		"mtime": "2026-07-25T13:31:36.628Z",
-		"size": 4069,
-		"path": "../public/assets/criar-roteiro-CEV4DkXg.js"
-	},
-	"/assets/criar-video-DJpYemlt.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1060-H0va/N4kXTPpt8kJ//pX8nD2MPs\"",
-		"mtime": "2026-07-25T13:31:36.634Z",
-		"size": 4192,
-		"path": "../public/assets/criar-video-DJpYemlt.js"
-	},
-	"/assets/dashboard-Cbn1b40g.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"3775-DQxY2iVJnD39cGdVcreFyCZg2ZE\"",
-		"mtime": "2026-07-25T13:31:36.634Z",
-		"size": 14197,
-		"path": "../public/assets/dashboard-Cbn1b40g.js"
-	},
-	"/assets/external-link-CpWBekh2.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"f0-GQtJZmAqhVbeqVUWUuv7/O2XDo8\"",
-		"mtime": "2026-07-25T13:31:36.634Z",
-		"size": 240,
-		"path": "../public/assets/external-link-CpWBekh2.js"
-	},
-	"/android-chrome-512x512.png/android-chrome-512x512.png": {
-		"type": "image/png",
-		"etag": "\"117b6-Tuhd0gWujp0LwOolV+Zb0kiAijI\"",
-		"mtime": "2026-07-25T01:25:10.141Z",
-		"size": 71606,
-		"path": "../public/android-chrome-512x512.png/android-chrome-512x512.png"
-	},
-	"/assets/historico-BIM7Wnw-.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"995-FmgmD5rQRNHASL9d8YcvtEEXcC4\"",
-		"mtime": "2026-07-25T13:31:36.636Z",
-		"size": 2453,
-		"path": "../public/assets/historico-BIM7Wnw-.js"
-	},
-	"/assets/history-3c3lptyB.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"e2-R35YuXz7BLW1M/cT16aYQVcGLhw\"",
-		"mtime": "2026-07-25T13:31:36.636Z",
-		"size": 226,
-		"path": "../public/assets/history-3c3lptyB.js"
-	},
-	"/assets/login-mN-DUq6m.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"5b1-qcRir/6RvfyhGOEGZeHBwxbuPPA\"",
-		"mtime": "2026-07-25T13:31:36.636Z",
-		"size": 1457,
-		"path": "../public/assets/login-mN-DUq6m.js"
 	},
 	"/android-chrome-192x192.png/android-chrome-192x192.png": {
 		"type": "image/png",
@@ -141,33 +30,103 @@ var public_assets_data_default = {
 		"size": 71289,
 		"path": "../public/android-chrome-192x192.png/android-chrome-192x192.png"
 	},
-	"/assets/planos-DRgTRjWn.js": {
+	"/assets/auth-B9qDe7fX.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"fda-PZdJh+G2yDUUww8pu0wmylXl0W4\"",
-		"mtime": "2026-07-25T13:31:36.636Z",
-		"size": 4058,
-		"path": "../public/assets/planos-DRgTRjWn.js"
+		"etag": "\"168-bwuM6HJ5NdKgDTSBq56HZnZqVkM\"",
+		"mtime": "2026-07-25T18:11:50.235Z",
+		"size": 360,
+		"path": "../public/assets/auth-B9qDe7fX.js"
 	},
-	"/assets/products-wqMObLJZ.js": {
+	"/assets/cadastro-MmAXqR_c.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"6d1-fnLpw4fQVDKLBmxwAmmgG79/6gE\"",
-		"mtime": "2026-07-25T13:31:36.639Z",
-		"size": 1745,
-		"path": "../public/assets/products-wqMObLJZ.js"
+		"etag": "\"4c0-/fEeqYt4LeIy9Ln/9IP08bmV7SI\"",
+		"mtime": "2026-07-25T18:11:50.237Z",
+		"size": 1216,
+		"path": "../public/assets/cadastro-MmAXqR_c.js"
 	},
-	"/assets/produtos-zVpGVS5B.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1466-V4UOt9OvoBEcd8E7eZlogucxA1k\"",
-		"mtime": "2026-07-25T13:31:36.640Z",
-		"size": 5222,
-		"path": "../public/assets/produtos-zVpGVS5B.js"
+	"/favicon-transparent.ico": {
+		"type": "image/vnd.microsoft.icon",
+		"etag": "\"21462-2lkfdVg9q/XogPKnsFy2NigmbRs\"",
+		"mtime": "2026-07-25T01:55:24.575Z",
+		"size": 136290,
+		"path": "../public/favicon-transparent.ico"
 	},
-	"/assets/PromptResult-CFAG8Q6b.js": {
+	"/assets/check-CAbYOGx3.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"c9d-Dc9onLdsPz69/NHHn01WWR3KvYM\"",
-		"mtime": "2026-07-25T13:31:36.626Z",
-		"size": 3229,
-		"path": "../public/assets/PromptResult-CFAG8Q6b.js"
+		"etag": "\"71-Vj+pD3YNwRL4rXq6P8M+Qgqmx34\"",
+		"mtime": "2026-07-25T18:11:50.237Z",
+		"size": 113,
+		"path": "../public/assets/check-CAbYOGx3.js"
+	},
+	"/assets/criar-avatar-nn4q-Jou.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"116c-CjaTnuVc3JLMhaf4HVcJ/mcnGms\"",
+		"mtime": "2026-07-25T18:11:50.238Z",
+		"size": 4460,
+		"path": "../public/assets/criar-avatar-nn4q-Jou.js"
+	},
+	"/assets/conta-B_8ig7hQ.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"cc3-X9b3mDxeso9eQo3yBVJh1jfflAI\"",
+		"mtime": "2026-07-25T18:11:50.237Z",
+		"size": 3267,
+		"path": "../public/assets/conta-B_8ig7hQ.js"
+	},
+	"/assets/copy-G9HUb5Bd.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"e1-+tTKRyzbtW+JdOCW5hcigA1kksM\"",
+		"mtime": "2026-07-25T18:11:50.238Z",
+		"size": 225,
+		"path": "../public/assets/copy-G9HUb5Bd.js"
+	},
+	"/assets/criar-criativo-CK8mDghf.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"22f2-432FBN9jGUjy0KinSrPQ+XQNae4\"",
+		"mtime": "2026-07-25T18:11:50.240Z",
+		"size": 8946,
+		"path": "../public/assets/criar-criativo-CK8mDghf.js"
+	},
+	"/assets/criar-roteiro-DDhcf5WV.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"fe5-hZl/IRS5WqQk4IMmfU5l5mjdBu4\"",
+		"mtime": "2026-07-25T18:11:50.241Z",
+		"size": 4069,
+		"path": "../public/assets/criar-roteiro-DDhcf5WV.js"
+	},
+	"/assets/criar-video-BwE5bnhO.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1060-fsMch1MPjePzg4nebJVxqMZmYhY\"",
+		"mtime": "2026-07-25T18:11:50.243Z",
+		"size": 4192,
+		"path": "../public/assets/criar-video-BwE5bnhO.js"
+	},
+	"/android-chrome-512x512.png/android-chrome-512x512.png": {
+		"type": "image/png",
+		"etag": "\"117b6-Tuhd0gWujp0LwOolV+Zb0kiAijI\"",
+		"mtime": "2026-07-25T01:25:10.141Z",
+		"size": 71606,
+		"path": "../public/android-chrome-512x512.png/android-chrome-512x512.png"
+	},
+	"/assets/dashboard-BXvOEKKC.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"3775-sZxAc3+oxQtPejsINbqnp1NhmPw\"",
+		"mtime": "2026-07-25T18:11:50.243Z",
+		"size": 14197,
+		"path": "../public/assets/dashboard-BXvOEKKC.js"
+	},
+	"/assets/external-link-hjet1T09.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"f0-wrsIF8cfhoLz3lxrYogrIEvRlpQ\"",
+		"mtime": "2026-07-25T18:11:50.243Z",
+		"size": 240,
+		"path": "../public/assets/external-link-hjet1T09.js"
+	},
+	"/assets/history-BGQfwihW.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"e2-GaKrL4GqVjA3deqokxnZsY8yjpo\"",
+		"mtime": "2026-07-25T18:11:50.243Z",
+		"size": 226,
+		"path": "../public/assets/history-BGQfwihW.js"
 	},
 	"/apple-touch-icon.png/apple-touch-icon.png": {
 		"type": "image/png",
@@ -176,103 +135,40 @@ var public_assets_data_default = {
 		"size": 71440,
 		"path": "../public/apple-touch-icon.png/apple-touch-icon.png"
 	},
-	"/assets/index-rWC2909x.js": {
+	"/assets/historico-ClRPclf-.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"7ab64-Mt5DhraUHGrXuuAr7B9Pa35L+yQ\"",
-		"mtime": "2026-07-25T13:31:36.624Z",
-		"size": 502628,
-		"path": "../public/assets/index-rWC2909x.js"
+		"etag": "\"995-3RTgZNMexDCbX2ZEAjPmeQAuBzM\"",
+		"mtime": "2026-07-25T18:11:50.243Z",
+		"size": 2453,
+		"path": "../public/assets/historico-ClRPclf-.js"
 	},
-	"/assets/hero-mockup-BXqNUzqP.png": {
-		"type": "image/png",
-		"etag": "\"9790d-V5BrodiXkoRkHfG1Q2Jp1oHiTFA\"",
-		"mtime": "2026-07-25T13:31:36.651Z",
-		"size": 620813,
-		"path": "../public/assets/hero-mockup-BXqNUzqP.png"
-	},
-	"/assets/rocket-jXt9h8-w.js": {
+	"/assets/login-C9Xuph_g.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1b9-zbfjD6WcabpQmoAm1ur+wJ6xfqo\"",
-		"mtime": "2026-07-25T13:31:36.641Z",
-		"size": 441,
-		"path": "../public/assets/rocket-jXt9h8-w.js"
+		"etag": "\"5b1-Qr3C/uTvzudHDsVe0aFNc8jdPWI\"",
+		"mtime": "2026-07-25T18:11:50.246Z",
+		"size": 1457,
+		"path": "../public/assets/login-C9Xuph_g.js"
 	},
-	"/assets/react-Ca03aNmg.js": {
+	"/assets/products-wqMObLJZ.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"209c-USFuEbwY5iMmvZ/V4vj+KOHLghg\"",
-		"mtime": "2026-07-25T13:31:36.640Z",
-		"size": 8348,
-		"path": "../public/assets/react-Ca03aNmg.js"
+		"etag": "\"6d1-fnLpw4fQVDKLBmxwAmmgG79/6gE\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 1745,
+		"path": "../public/assets/products-wqMObLJZ.js"
 	},
-	"/assets/search-DPbPHNZh.js": {
+	"/assets/produtos-COq0gMLQ.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"a3-29KRPMKCkB5QO/0BbZQPrGbWuvA\"",
-		"mtime": "2026-07-25T13:31:36.643Z",
-		"size": 163,
-		"path": "../public/assets/search-DPbPHNZh.js"
+		"etag": "\"1466-WGdwDkqx6m4K8+Dp2RNU6i4D1/s\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 5222,
+		"path": "../public/assets/produtos-COq0gMLQ.js"
 	},
-	"/assets/routes-DQRwRcfO.js": {
+	"/assets/planos-CFH4qxJ9.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"705e-MMqBQwo71fCksPS+UEJZW6WF2I0\"",
-		"mtime": "2026-07-25T13:31:36.642Z",
-		"size": 28766,
-		"path": "../public/assets/routes-DQRwRcfO.js"
-	},
-	"/assets/sparkles-B_xOInTM.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1e3-IfgUlU2kUqtXBHGwPjaZOceFjQk\"",
-		"mtime": "2026-07-25T13:31:36.644Z",
-		"size": 483,
-		"path": "../public/assets/sparkles-B_xOInTM.js"
-	},
-	"/assets/styles-CYL_QDhB.css": {
-		"type": "text/css; charset=utf-8",
-		"etag": "\"1b396-30F/xhUzsreC4CrpmaOadB1a8QU\"",
-		"mtime": "2026-07-25T13:31:36.651Z",
-		"size": 111510,
-		"path": "../public/assets/styles-CYL_QDhB.css"
-	},
-	"/assets/videos-DZGv8WmL.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"b4d-ideP9OM0ji5RBxeEEOiSBPJxlkU\"",
-		"mtime": "2026-07-25T13:31:36.645Z",
-		"size": 2893,
-		"path": "../public/assets/videos-DZGv8WmL.js"
-	},
-	"/assets/teste-supabase-9QER977w.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"198-9Svl5y0nr5K2yZDWiMVSvEVxyd0\"",
-		"mtime": "2026-07-25T13:31:36.645Z",
-		"size": 408,
-		"path": "../public/assets/teste-supabase-9QER977w.js"
-	},
-	"/assets/videos-movimento-BsJNlc51.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"cbc-lFRr/BVmhrjTa8m42xilAlDeRtc\"",
-		"mtime": "2026-07-25T13:31:36.645Z",
-		"size": 3260,
-		"path": "../public/assets/videos-movimento-BsJNlc51.js"
-	},
-	"/assets/zap-un5LbSxN.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1ea-XdfDC7z6/L82wwExbXXi14WC2tc\"",
-		"mtime": "2026-07-25T13:31:36.651Z",
-		"size": 490,
-		"path": "../public/assets/zap-un5LbSxN.js"
-	},
-	"/assets/wand-sparkles-DfMKKhTZ.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1f6-BIpGSE2861J03Tth1/MF7njPZv4\"",
-		"mtime": "2026-07-25T13:31:36.645Z",
-		"size": 502,
-		"path": "../public/assets/wand-sparkles-DfMKKhTZ.js"
-	},
-	"/assets/supabase-CTdSiF25.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"31f4f-2cncVUo8WTRAhuRqUEoCf2R5pDE\"",
-		"mtime": "2026-07-25T13:31:36.644Z",
-		"size": 204623,
-		"path": "../public/assets/supabase-CTdSiF25.js"
+		"etag": "\"fda-0ZO9Ea91vjq8CuG9SbpbzJReZ8w\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 4058,
+		"path": "../public/assets/planos-CFH4qxJ9.js"
 	},
 	"/favicon-16x16.png/favicon-16x16.png": {
 		"type": "image/png",
@@ -280,6 +176,111 @@ var public_assets_data_default = {
 		"mtime": "2026-07-25T01:13:21.652Z",
 		"size": 70972,
 		"path": "../public/favicon-16x16.png/favicon-16x16.png"
+	},
+	"/assets/index-Chm4CBdT.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"7ac3a-oipJjRmNa1VFONMXM89z4GdfYqc\"",
+		"mtime": "2026-07-25T18:11:50.233Z",
+		"size": 502842,
+		"path": "../public/assets/index-Chm4CBdT.js"
+	},
+	"/assets/hero-mockup-BXqNUzqP.png": {
+		"type": "image/png",
+		"etag": "\"9790d-V5BrodiXkoRkHfG1Q2Jp1oHiTFA\"",
+		"mtime": "2026-07-25T18:11:50.259Z",
+		"size": 620813,
+		"path": "../public/assets/hero-mockup-BXqNUzqP.png"
+	},
+	"/assets/PromptResult-Bz_csDsq.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"c9d-t744WgpsWgf1EQLwU0xHUOg4M0E\"",
+		"mtime": "2026-07-25T18:11:50.233Z",
+		"size": 3229,
+		"path": "../public/assets/PromptResult-Bz_csDsq.js"
+	},
+	"/assets/rocket-Bz_R60Ef.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1b9-y6oWzAz5Hm6PSHd/Mzw2q7mnGsA\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 441,
+		"path": "../public/assets/rocket-Bz_R60Ef.js"
+	},
+	"/assets/search-CJVDY8DU.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"a3-WLkgEsZ4XrfRUKT18hY+DYLNSNU\"",
+		"mtime": "2026-07-25T18:11:50.253Z",
+		"size": 163,
+		"path": "../public/assets/search-CJVDY8DU.js"
+	},
+	"/assets/react-Od-laFSK.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"209c-bKsuzvfV0XeNcw487SQwNkAhbYI\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 8348,
+		"path": "../public/assets/react-Od-laFSK.js"
+	},
+	"/assets/sparkles-W-ZigeLG.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1e3-Jahq7DbD7nFHhn1a6EDCXlIThq8\"",
+		"mtime": "2026-07-25T18:11:50.254Z",
+		"size": 483,
+		"path": "../public/assets/sparkles-W-ZigeLG.js"
+	},
+	"/assets/routes-CRvcggv7.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"705e-OqAvt9dJ76apMQxtPGyjmrMXCoc\"",
+		"mtime": "2026-07-25T18:11:50.248Z",
+		"size": 28766,
+		"path": "../public/assets/routes-CRvcggv7.js"
+	},
+	"/assets/styles-CR2mwsN7.css": {
+		"type": "text/css; charset=utf-8",
+		"etag": "\"1b396-JKg8rdgIg+bQOueeYqzPBXSfmH4\"",
+		"mtime": "2026-07-25T18:11:50.259Z",
+		"size": 111510,
+		"path": "../public/assets/styles-CR2mwsN7.css"
+	},
+	"/assets/videos-DMBQ7eDJ.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"b4d-6+c7TxbxuMS8LqEExzuT4TyzBSU\"",
+		"mtime": "2026-07-25T18:11:50.255Z",
+		"size": 2893,
+		"path": "../public/assets/videos-DMBQ7eDJ.js"
+	},
+	"/assets/teste-supabase-BTtiZdWh.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"198-XhRKzh9BO04j1Pv5KTzqIy3BDXE\"",
+		"mtime": "2026-07-25T18:11:50.255Z",
+		"size": 408,
+		"path": "../public/assets/teste-supabase-BTtiZdWh.js"
+	},
+	"/assets/wand-sparkles-r_3GvJ9B.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1f6-1H1j/AYAzH+m4tniesEVeMAhrws\"",
+		"mtime": "2026-07-25T18:11:50.255Z",
+		"size": 502,
+		"path": "../public/assets/wand-sparkles-r_3GvJ9B.js"
+	},
+	"/assets/videos-movimento-xTm2mKRg.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"cbc-ofDsfn25abYcKC40/Bhzvc5qU68\"",
+		"mtime": "2026-07-25T18:11:50.255Z",
+		"size": 3260,
+		"path": "../public/assets/videos-movimento-xTm2mKRg.js"
+	},
+	"/assets/zap-iBNA_5my.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1ea-cXZlLDXzQ86KygS4mUjmq9mooLw\"",
+		"mtime": "2026-07-25T18:11:50.259Z",
+		"size": 490,
+		"path": "../public/assets/zap-iBNA_5my.js"
+	},
+	"/assets/supabase-4hDWeKaE.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"32005-K29pepsY+4BXgCHqfZUvgTXl/Gc\"",
+		"mtime": "2026-07-25T18:11:50.254Z",
+		"size": 204805,
+		"path": "../public/assets/supabase-4hDWeKaE.js"
 	},
 	"/favicon-32x32.png/favicon-32x32.png": {
 		"type": "image/png",
@@ -295,6 +296,13 @@ var public_assets_data_default = {
 		"size": 1271637,
 		"path": "../public/og-image.png/og-image.png"
 	},
+	"/images/avatars/expressao-confiante.png": {
+		"type": "image/png",
+		"etag": "\"168ca9-KaO6mLsggIQeIfV3anV05h9j/k8\"",
+		"mtime": "2026-07-18T16:56:42.070Z",
+		"size": 1477801,
+		"path": "../public/images/avatars/expressao-confiante.png"
+	},
 	"/images/avatars/expressao-elegante.png": {
 		"type": "image/png",
 		"etag": "\"138d5c-3Q30CPa7GvRXgQErVumCMVjH5dc\"",
@@ -309,12 +317,12 @@ var public_assets_data_default = {
 		"size": 1451023,
 		"path": "../public/images/avatars/expressao-natural.png"
 	},
-	"/images/avatars/expressao-confiante.png": {
+	"/images/avatars/expressao-sorrindo.png": {
 		"type": "image/png",
-		"etag": "\"168ca9-KaO6mLsggIQeIfV3anV05h9j/k8\"",
-		"mtime": "2026-07-18T16:56:42.070Z",
-		"size": 1477801,
-		"path": "../public/images/avatars/expressao-confiante.png"
+		"etag": "\"16448e-qzjY6t7GM3kSY5qTT3UkE4OBaaE\"",
+		"mtime": "2026-07-18T16:56:28.468Z",
+		"size": 1459342,
+		"path": "../public/images/avatars/expressao-sorrindo.png"
 	},
 	"/images/avatars/expressao-serio.png": {
 		"type": "image/png",
@@ -323,47 +331,12 @@ var public_assets_data_default = {
 		"size": 1444113,
 		"path": "../public/images/avatars/expressao-serio.png"
 	},
-	"/images/avatars/expressao-sorrindo.png": {
-		"type": "image/png",
-		"etag": "\"16448e-qzjY6t7GM3kSY5qTT3UkE4OBaaE\"",
-		"mtime": "2026-07-18T16:56:28.468Z",
-		"size": 1459342,
-		"path": "../public/images/avatars/expressao-sorrindo.png"
-	},
-	"/images/avatars/cabelo-ruivo.png": {
-		"type": "image/png",
-		"etag": "\"26e25a-dakN6JrSkBoy8z/jx5DbYa7mGMI\"",
-		"mtime": "2026-07-18T16:38:31.497Z",
-		"size": 2548314,
-		"path": "../public/images/avatars/cabelo-ruivo.png"
-	},
-	"/images/avatars/cabelo-loiro.png": {
-		"type": "image/png",
-		"etag": "\"282bd0-E0iw/AUzbDdA69+JZZFtvq2tb10\"",
-		"mtime": "2026-07-18T16:38:24.125Z",
-		"size": 2632656,
-		"path": "../public/images/avatars/cabelo-loiro.png"
-	},
-	"/images/avatars/cabelo-grisalho.png": {
-		"type": "image/png",
-		"etag": "\"2885e5-7Ub5q+P3Cu8Fg+21kSQE5vROFhA\"",
-		"mtime": "2026-07-18T16:38:40.407Z",
-		"size": 2655717,
-		"path": "../public/images/avatars/cabelo-grisalho.png"
-	},
 	"/images/avatars/cabelo-castanho.png": {
 		"type": "image/png",
 		"etag": "\"2a5e16-HuaTV0UZ2elWYWlS1nY9NiQ/fdI\"",
 		"mtime": "2026-07-18T16:38:16.460Z",
 		"size": 2776598,
 		"path": "../public/images/avatars/cabelo-castanho.png"
-	},
-	"/images/avatars/idade-jovem.png": {
-		"type": "image/png",
-		"etag": "\"16240f-/XZJENviY3c6+Zo5UA7m/2sf0+0\"",
-		"mtime": "2026-07-18T16:47:11.994Z",
-		"size": 1451023,
-		"path": "../public/images/avatars/idade-jovem.png"
 	},
 	"/images/avatars/cabelo-preto.png": {
 		"type": "image/png",
@@ -372,6 +345,13 @@ var public_assets_data_default = {
 		"size": 2908726,
 		"path": "../public/images/avatars/cabelo-preto.png"
 	},
+	"/images/avatars/cabelo-grisalho.png": {
+		"type": "image/png",
+		"etag": "\"2885e5-7Ub5q+P3Cu8Fg+21kSQE5vROFhA\"",
+		"mtime": "2026-07-18T16:38:40.407Z",
+		"size": 2655717,
+		"path": "../public/images/avatars/cabelo-grisalho.png"
+	},
 	"/images/avatars/idade-adulto.png": {
 		"type": "image/png",
 		"etag": "\"16a3c7-/U7Ma6SuBoZUSFJRHQbqStF3mjQ\"",
@@ -379,12 +359,33 @@ var public_assets_data_default = {
 		"size": 1483719,
 		"path": "../public/images/avatars/idade-adulto.png"
 	},
+	"/images/avatars/idade-jovem.png": {
+		"type": "image/png",
+		"etag": "\"16240f-/XZJENviY3c6+Zo5UA7m/2sf0+0\"",
+		"mtime": "2026-07-18T16:47:11.994Z",
+		"size": 1451023,
+		"path": "../public/images/avatars/idade-jovem.png"
+	},
+	"/images/avatars/cabelo-ruivo.png": {
+		"type": "image/png",
+		"etag": "\"26e25a-dakN6JrSkBoy8z/jx5DbYa7mGMI\"",
+		"mtime": "2026-07-18T16:38:31.497Z",
+		"size": 2548314,
+		"path": "../public/images/avatars/cabelo-ruivo.png"
+	},
 	"/images/avatars/pele-negra.png": {
 		"type": "image/png",
 		"etag": "\"128e4e-Td/HtX4ZuCA7DCOAa19E2LNbfSY\"",
 		"mtime": "2026-07-18T15:59:29.237Z",
 		"size": 1216078,
 		"path": "../public/images/avatars/pele-negra.png"
+	},
+	"/images/avatars/pele-branca.png": {
+		"type": "image/png",
+		"etag": "\"1075c7-WhH0L0jTWaKuh3ZbmSkKZIS69r0\"",
+		"mtime": "2026-07-18T15:55:52.417Z",
+		"size": 1078727,
+		"path": "../public/images/avatars/pele-branca.png"
 	},
 	"/images/avatars/pele-asiatica.png": {
 		"type": "image/png",
@@ -400,26 +401,12 @@ var public_assets_data_default = {
 		"size": 1203807,
 		"path": "../public/images/avatars/pele-parda.png"
 	},
-	"/images/avatars/pele-branca.png": {
+	"/images/avatars/cabelo-loiro.png": {
 		"type": "image/png",
-		"etag": "\"1075c7-WhH0L0jTWaKuh3ZbmSkKZIS69r0\"",
-		"mtime": "2026-07-18T15:55:52.417Z",
-		"size": 1078727,
-		"path": "../public/images/avatars/pele-branca.png"
-	},
-	"/images/avatars/homem.png": {
-		"type": "image/png",
-		"etag": "\"1b843b-1zeOdUl2UmNKsfai/yGljUxzGgM\"",
-		"mtime": "2026-07-18T15:48:15.920Z",
-		"size": 1803323,
-		"path": "../public/images/avatars/homem.png"
-	},
-	"/images/avatars/olhos-castanho.png": {
-		"type": "image/png",
-		"etag": "\"1ab318-kORFo+6tyilbYf7W6goyy0ufGeM\"",
-		"mtime": "2026-07-18T16:26:44.140Z",
-		"size": 1749784,
-		"path": "../public/images/avatars/olhos-castanho.png"
+		"etag": "\"282bd0-E0iw/AUzbDdA69+JZZFtvq2tb10\"",
+		"mtime": "2026-07-18T16:38:24.125Z",
+		"size": 2632656,
+		"path": "../public/images/avatars/cabelo-loiro.png"
 	},
 	"/images/avatars/olhos-azul.png": {
 		"type": "image/png",
@@ -428,12 +415,19 @@ var public_assets_data_default = {
 		"size": 1707456,
 		"path": "../public/images/avatars/olhos-azul.png"
 	},
-	"/images/avatars/mulher.png": {
+	"/images/avatars/homem.png": {
 		"type": "image/png",
-		"etag": "\"1e7339-BCD95k9PM12xmWXUo2v2Li2amDc\"",
-		"mtime": "2026-07-18T15:48:19.654Z",
-		"size": 1995577,
-		"path": "../public/images/avatars/mulher.png"
+		"etag": "\"1b843b-1zeOdUl2UmNKsfai/yGljUxzGgM\"",
+		"mtime": "2026-07-18T15:48:15.920Z",
+		"size": 1803323,
+		"path": "../public/images/avatars/homem.png"
+	},
+	"/images/avatars/olhos-mel.png": {
+		"type": "image/png",
+		"etag": "\"1b062c-W/j/xamXX+uGuKCFVOyY16+mVD8\"",
+		"mtime": "2026-07-18T16:26:53.733Z",
+		"size": 1771052,
+		"path": "../public/images/avatars/olhos-mel.png"
 	},
 	"/images/avatars/olhos-preto.png": {
 		"type": "image/png",
@@ -449,12 +443,19 @@ var public_assets_data_default = {
 		"size": 1738898,
 		"path": "../public/images/avatars/olhos-verde.png"
 	},
-	"/images/avatars/olhos-mel.png": {
+	"/images/avatars/mulher.png": {
 		"type": "image/png",
-		"etag": "\"1b062c-W/j/xamXX+uGuKCFVOyY16+mVD8\"",
-		"mtime": "2026-07-18T16:26:53.733Z",
-		"size": 1771052,
-		"path": "../public/images/avatars/olhos-mel.png"
+		"etag": "\"1e7339-BCD95k9PM12xmWXUo2v2Li2amDc\"",
+		"mtime": "2026-07-18T15:48:19.654Z",
+		"size": 1995577,
+		"path": "../public/images/avatars/mulher.png"
+	},
+	"/images/avatars/olhos-castanho.png": {
+		"type": "image/png",
+		"etag": "\"1ab318-kORFo+6tyilbYf7W6goyy0ufGeM\"",
+		"mtime": "2026-07-18T16:26:44.140Z",
+		"size": 1749784,
+		"path": "../public/images/avatars/olhos-castanho.png"
 	},
 	"/images/avatars/roupa-academia.png": {
 		"type": "image/png",
@@ -470,19 +471,19 @@ var public_assets_data_default = {
 		"size": 1392443,
 		"path": "../public/images/avatars/roupa-casual.png"
 	},
-	"/images/avatars/roupa-luxo.png": {
-		"type": "image/png",
-		"etag": "\"1ce34c-irgoQB9kvR6Loj9deVmq5rYMEwQ\"",
-		"mtime": "2026-07-18T17:29:56.258Z",
-		"size": 1893196,
-		"path": "../public/images/avatars/roupa-luxo.png"
-	},
 	"/images/avatars/roupa-social.png": {
 		"type": "image/png",
 		"etag": "\"15dd27-b6dPI+gN3Sv2MPWg5V/u5wpza5U\"",
 		"mtime": "2026-07-18T17:29:49.775Z",
 		"size": 1432871,
 		"path": "../public/images/avatars/roupa-social.png"
+	},
+	"/images/avatars/roupa-luxo.png": {
+		"type": "image/png",
+		"etag": "\"1ce34c-irgoQB9kvR6Loj9deVmq5rYMEwQ\"",
+		"mtime": "2026-07-18T17:29:56.258Z",
+		"size": 1893196,
+		"path": "../public/images/avatars/roupa-luxo.png"
 	},
 	"/images/avatars/roupa-praia.png": {
 		"type": "image/png",
@@ -491,13 +492,6 @@ var public_assets_data_default = {
 		"size": 1670491,
 		"path": "../public/images/avatars/roupa-praia.png"
 	},
-	"/images/products/p10.png": {
-		"type": "image/png",
-		"etag": "\"155439-rDzwszW+EavNfYfCLPnlXYyrOr8\"",
-		"mtime": "2026-07-18T08:19:52.089Z",
-		"size": 1397817,
-		"path": "../public/images/products/p10.png"
-	},
 	"/images/avatars/roupa-vestido.png": {
 		"type": "image/png",
 		"etag": "\"1cdcb6-Ov2ISQJyHv3vW+m7bVoWl0Yh7gM\"",
@@ -505,26 +499,124 @@ var public_assets_data_default = {
 		"size": 1891510,
 		"path": "../public/images/avatars/roupa-vestido.png"
 	},
-	"/images/products/p6.png": {
+	"/images/criativo/angulo-3-4.png": {
 		"type": "image/png",
-		"etag": "\"e8c49-m2zOe77kneRiObQo3Bx0TBoePY8\"",
-		"mtime": "2026-07-18T08:19:16.063Z",
-		"size": 953417,
-		"path": "../public/images/products/p6.png"
+		"etag": "\"17a520-OpG8iQTyigm8ohg3dx8yMH12+UE\"",
+		"mtime": "2026-07-18T17:56:20.692Z",
+		"size": 1549600,
+		"path": "../public/images/criativo/angulo-3-4.png"
 	},
-	"/images/products/p8.png": {
+	"/images/criativo/angulo-perfil.png": {
 		"type": "image/png",
-		"etag": "\"d50b2-WxHe4algpZdmB2falfdRia8kOi0\"",
-		"mtime": "2026-07-18T08:19:35.000Z",
-		"size": 872626,
-		"path": "../public/images/products/p8.png"
+		"etag": "\"125d83-C/nXMLq50fUqyX/TXf4k1C0EcDU\"",
+		"mtime": "2026-07-18T17:56:24.736Z",
+		"size": 1203587,
+		"path": "../public/images/criativo/angulo-perfil.png"
 	},
-	"/images/products/p11.png": {
+	"/images/criativo/angulo-frontal.png": {
 		"type": "image/png",
-		"etag": "\"143e4d-a3bz69KRyzSywvNWxmDbrq2KHJw\"",
-		"mtime": "2026-07-18T08:19:57.360Z",
-		"size": 1326669,
-		"path": "../public/images/products/p11.png"
+		"etag": "\"156dc0-dwofCFPZN/Fk1Dh1HEbVRD56s3g\"",
+		"mtime": "2026-07-18T17:56:31.278Z",
+		"size": 1404352,
+		"path": "../public/images/criativo/angulo-frontal.png"
+	},
+	"/images/criativo/cinematica.png": {
+		"type": "image/png",
+		"etag": "\"16ff88-8hrhWq3rdyQxH6kaTgjBvLxNTxw\"",
+		"mtime": "2026-07-18T20:25:45.575Z",
+		"size": 1507208,
+		"path": "../public/images/criativo/cinematica.png"
+	},
+	"/images/criativo/estudio-luz.png": {
+		"type": "image/png",
+		"etag": "\"10e439-8CPcDBE5rxpk/yaOajTtvWL7tDo\"",
+		"mtime": "2026-07-18T20:19:01.602Z",
+		"size": 1107001,
+		"path": "../public/images/criativo/estudio-luz.png"
+	},
+	"/images/criativo/estudio.png": {
+		"type": "image/png",
+		"etag": "\"144e27-a/M9n+DywEvMkaHC2xcFkBeJCeI\"",
+		"mtime": "2026-07-18T19:50:39.299Z",
+		"size": 1330727,
+		"path": "../public/images/criativo/estudio.png"
+	},
+	"/images/criativo/angulo-contra.png": {
+		"type": "image/png",
+		"etag": "\"194246-Mx4YSpEYjAjl+iCdAvCUDpr0B1Q\"",
+		"mtime": "2026-07-18T17:56:14.330Z",
+		"size": 1655366,
+		"path": "../public/images/criativo/angulo-contra.png"
+	},
+	"/images/criativo/natural.png": {
+		"type": "image/png",
+		"etag": "\"11045a-OXpBe4RSh1tf8yorBBzmbASZRqo\"",
+		"mtime": "2026-07-18T20:18:53.681Z",
+		"size": 1115226,
+		"path": "../public/images/criativo/natural.png"
+	},
+	"/images/criativo/minimalista.png": {
+		"type": "image/png",
+		"etag": "\"16935b-YkD3g3S6aR+v0wZvpj+S7313974\"",
+		"mtime": "2026-07-18T20:37:21.511Z",
+		"size": 1479515,
+		"path": "../public/images/criativo/minimalista.png"
+	},
+	"/images/criativo/neon.png": {
+		"type": "image/png",
+		"etag": "\"172aa9-Si8C30hFc+gakqJqiAxNx7qchoE\"",
+		"mtime": "2026-07-18T20:19:09.504Z",
+		"size": 1518249,
+		"path": "../public/images/criativo/neon.png"
+	},
+	"/images/criativo/apartamento.png": {
+		"type": "image/png",
+		"etag": "\"24701b-RBSWZQxT32RVU6cPgsI4bUrEcEs\"",
+		"mtime": "2026-07-18T19:46:32.750Z",
+		"size": 2387995,
+		"path": "../public/images/criativo/apartamento.png"
+	},
+	"/images/criativo/golden.png": {
+		"type": "image/png",
+		"etag": "\"1a44b0-1R7FY/HKoMOBIlIFRB8mOh+QfAM\"",
+		"mtime": "2026-07-18T20:18:01.891Z",
+		"size": 1721520,
+		"path": "../public/images/criativo/golden.png"
+	},
+	"/images/criativo/luxo.png": {
+		"type": "image/png",
+		"etag": "\"1d2522-sFjrk7jMm18UxjvjoZLrBdl1qCY\"",
+		"mtime": "2026-07-18T20:37:27.787Z",
+		"size": 1910050,
+		"path": "../public/images/criativo/luxo.png"
+	},
+	"/images/criativo/cinematico.png": {
+		"type": "image/png",
+		"etag": "\"235188-JL4ABOY+ctOWR/R+Te0a9V8qWyc\"",
+		"mtime": "2026-07-18T20:37:41.862Z",
+		"size": 2314632,
+		"path": "../public/images/criativo/cinematico.png"
+	},
+	"/images/criativo/escritorio.png": {
+		"type": "image/png",
+		"etag": "\"23967f-BZumn/thzTCWIdQ2PwN9PcLszFc\"",
+		"mtime": "2026-07-18T19:46:50.734Z",
+		"size": 2332287,
+		"path": "../public/images/criativo/escritorio.png"
+	},
+	"/images/criativo/editorial.png": {
+		"type": "image/png",
+		"etag": "\"2510c6-C0Uzo0utvcb3Xz2APKnmnC+5xVk\"",
+		"mtime": "2026-07-18T20:37:47.929Z",
+		"size": 2429126,
+		"path": "../public/images/criativo/editorial.png"
+	},
+	"/images/criativo/praia.png": {
+		"type": "image/png",
+		"etag": "\"243c3e-XYI+rwau1RzoqQrh9i/zJda+AsY\"",
+		"mtime": "2026-07-18T19:46:43.259Z",
+		"size": 2374718,
+		"path": "../public/images/criativo/praia.png"
 	},
 	"/images/products/p1.png": {
 		"type": "image/png",
@@ -533,12 +625,75 @@ var public_assets_data_default = {
 		"size": 2026182,
 		"path": "../public/images/products/p1.png"
 	},
+	"/images/products/p11.png": {
+		"type": "image/png",
+		"etag": "\"143e4d-a3bz69KRyzSywvNWxmDbrq2KHJw\"",
+		"mtime": "2026-07-18T08:19:57.360Z",
+		"size": 1326669,
+		"path": "../public/images/products/p11.png"
+	},
+	"/images/products/p10.png": {
+		"type": "image/png",
+		"etag": "\"155439-rDzwszW+EavNfYfCLPnlXYyrOr8\"",
+		"mtime": "2026-07-18T08:19:52.089Z",
+		"size": 1397817,
+		"path": "../public/images/products/p10.png"
+	},
+	"/images/criativo/vibrante.png": {
+		"type": "image/png",
+		"etag": "\"239871-UR0sM9yOt2mmEighZmh/A0Y0a0M\"",
+		"mtime": "2026-07-18T20:37:33.981Z",
+		"size": 2332785,
+		"path": "../public/images/criativo/vibrante.png"
+	},
+	"/images/criativo/natureza.png": {
+		"type": "image/png",
+		"etag": "\"2c1f15-BkpDxryq0aFIywqmoUylBg4YkqY\"",
+		"mtime": "2026-07-18T19:46:57.927Z",
+		"size": 2891541,
+		"path": "../public/images/criativo/natureza.png"
+	},
+	"/images/criativo/rua.png": {
+		"type": "image/png",
+		"etag": "\"2a5e5b-en20U2AXLLj72lVlYYaUC7BMzpw\"",
+		"mtime": "2026-07-18T19:46:36.554Z",
+		"size": 2776667,
+		"path": "../public/images/criativo/rua.png"
+	},
+	"/images/products/p12.png": {
+		"type": "image/png",
+		"etag": "\"19b4ee-y52KekJOUeriuSP675k4XFC6qdk\"",
+		"mtime": "2026-07-18T08:20:05.915Z",
+		"size": 1684718,
+		"path": "../public/images/products/p12.png"
+	},
 	"/images/products/p2.png": {
 		"type": "image/png",
 		"etag": "\"1442c4-i5mvo/PjjQ0riwblZ2wiuyaE2aY\"",
 		"mtime": "2026-07-18T07:59:15.890Z",
 		"size": 1327812,
 		"path": "../public/images/products/p2.png"
+	},
+	"/images/products/p6.png": {
+		"type": "image/png",
+		"etag": "\"e8c49-m2zOe77kneRiObQo3Bx0TBoePY8\"",
+		"mtime": "2026-07-18T08:19:16.063Z",
+		"size": 953417,
+		"path": "../public/images/products/p6.png"
+	},
+	"/images/products/p13.png": {
+		"type": "image/png",
+		"etag": "\"1d4b77-QLdJTbSjjVKGU1JOOTHP4qHiTxA\"",
+		"mtime": "2026-07-18T08:30:29.924Z",
+		"size": 1919863,
+		"path": "../public/images/products/p13.png"
+	},
+	"/images/products/p8.png": {
+		"type": "image/png",
+		"etag": "\"d50b2-WxHe4algpZdmB2falfdRia8kOi0\"",
+		"mtime": "2026-07-18T08:19:35.000Z",
+		"size": 872626,
+		"path": "../public/images/products/p8.png"
 	},
 	"/images/products/p3.png": {
 		"type": "image/png",
@@ -561,187 +716,12 @@ var public_assets_data_default = {
 		"size": 1243874,
 		"path": "../public/images/products/p7.png"
 	},
-	"/images/products/p12.png": {
-		"type": "image/png",
-		"etag": "\"19b4ee-y52KekJOUeriuSP675k4XFC6qdk\"",
-		"mtime": "2026-07-18T08:20:05.915Z",
-		"size": 1684718,
-		"path": "../public/images/products/p12.png"
-	},
-	"/images/products/p13.png": {
-		"type": "image/png",
-		"etag": "\"1d4b77-QLdJTbSjjVKGU1JOOTHP4qHiTxA\"",
-		"mtime": "2026-07-18T08:30:29.924Z",
-		"size": 1919863,
-		"path": "../public/images/products/p13.png"
-	},
 	"/images/products/p5.png": {
 		"type": "image/png",
 		"etag": "\"192922-BZ7ajWr0zc5AJQ6eeR9MLjf0cUM\"",
 		"mtime": "2026-07-18T08:03:43.361Z",
 		"size": 1648930,
 		"path": "../public/images/products/p5.png"
-	},
-	"/images/criativo/angulo-frontal.png": {
-		"type": "image/png",
-		"etag": "\"156dc0-dwofCFPZN/Fk1Dh1HEbVRD56s3g\"",
-		"mtime": "2026-07-18T17:56:31.278Z",
-		"size": 1404352,
-		"path": "../public/images/criativo/angulo-frontal.png"
-	},
-	"/images/criativo/angulo-3-4.png": {
-		"type": "image/png",
-		"etag": "\"17a520-OpG8iQTyigm8ohg3dx8yMH12+UE\"",
-		"mtime": "2026-07-18T17:56:20.692Z",
-		"size": 1549600,
-		"path": "../public/images/criativo/angulo-3-4.png"
-	},
-	"/images/criativo/angulo-perfil.png": {
-		"type": "image/png",
-		"etag": "\"125d83-C/nXMLq50fUqyX/TXf4k1C0EcDU\"",
-		"mtime": "2026-07-18T17:56:24.736Z",
-		"size": 1203587,
-		"path": "../public/images/criativo/angulo-perfil.png"
-	},
-	"/images/criativo/cinematica.png": {
-		"type": "image/png",
-		"etag": "\"16ff88-8hrhWq3rdyQxH6kaTgjBvLxNTxw\"",
-		"mtime": "2026-07-18T20:25:45.575Z",
-		"size": 1507208,
-		"path": "../public/images/criativo/cinematica.png"
-	},
-	"/images/criativo/angulo-contra.png": {
-		"type": "image/png",
-		"etag": "\"194246-Mx4YSpEYjAjl+iCdAvCUDpr0B1Q\"",
-		"mtime": "2026-07-18T17:56:14.330Z",
-		"size": 1655366,
-		"path": "../public/images/criativo/angulo-contra.png"
-	},
-	"/images/products/p9.png": {
-		"type": "image/png",
-		"etag": "\"19050d-ZjOoEjHF8U+SkpoPDDKjYIFGu0A\"",
-		"mtime": "2026-07-18T08:19:44.000Z",
-		"size": 1639693,
-		"path": "../public/images/products/p9.png"
-	},
-	"/images/criativo/estudio-luz.png": {
-		"type": "image/png",
-		"etag": "\"10e439-8CPcDBE5rxpk/yaOajTtvWL7tDo\"",
-		"mtime": "2026-07-18T20:19:01.602Z",
-		"size": 1107001,
-		"path": "../public/images/criativo/estudio-luz.png"
-	},
-	"/images/criativo/apartamento.png": {
-		"type": "image/png",
-		"etag": "\"24701b-RBSWZQxT32RVU6cPgsI4bUrEcEs\"",
-		"mtime": "2026-07-18T19:46:32.750Z",
-		"size": 2387995,
-		"path": "../public/images/criativo/apartamento.png"
-	},
-	"/images/criativo/cinematico.png": {
-		"type": "image/png",
-		"etag": "\"235188-JL4ABOY+ctOWR/R+Te0a9V8qWyc\"",
-		"mtime": "2026-07-18T20:37:41.862Z",
-		"size": 2314632,
-		"path": "../public/images/criativo/cinematico.png"
-	},
-	"/images/criativo/estudio.png": {
-		"type": "image/png",
-		"etag": "\"144e27-a/M9n+DywEvMkaHC2xcFkBeJCeI\"",
-		"mtime": "2026-07-18T19:50:39.299Z",
-		"size": 1330727,
-		"path": "../public/images/criativo/estudio.png"
-	},
-	"/images/criativo/editorial.png": {
-		"type": "image/png",
-		"etag": "\"2510c6-C0Uzo0utvcb3Xz2APKnmnC+5xVk\"",
-		"mtime": "2026-07-18T20:37:47.929Z",
-		"size": 2429126,
-		"path": "../public/images/criativo/editorial.png"
-	},
-	"/images/criativo/minimalista.png": {
-		"type": "image/png",
-		"etag": "\"16935b-YkD3g3S6aR+v0wZvpj+S7313974\"",
-		"mtime": "2026-07-18T20:37:21.511Z",
-		"size": 1479515,
-		"path": "../public/images/criativo/minimalista.png"
-	},
-	"/images/criativo/natural.png": {
-		"type": "image/png",
-		"etag": "\"11045a-OXpBe4RSh1tf8yorBBzmbASZRqo\"",
-		"mtime": "2026-07-18T20:18:53.681Z",
-		"size": 1115226,
-		"path": "../public/images/criativo/natural.png"
-	},
-	"/images/criativo/escritorio.png": {
-		"type": "image/png",
-		"etag": "\"23967f-BZumn/thzTCWIdQ2PwN9PcLszFc\"",
-		"mtime": "2026-07-18T19:46:50.734Z",
-		"size": 2332287,
-		"path": "../public/images/criativo/escritorio.png"
-	},
-	"/images/criativo/golden.png": {
-		"type": "image/png",
-		"etag": "\"1a44b0-1R7FY/HKoMOBIlIFRB8mOh+QfAM\"",
-		"mtime": "2026-07-18T20:18:01.891Z",
-		"size": 1721520,
-		"path": "../public/images/criativo/golden.png"
-	},
-	"/images/criativo/luxo.png": {
-		"type": "image/png",
-		"etag": "\"1d2522-sFjrk7jMm18UxjvjoZLrBdl1qCY\"",
-		"mtime": "2026-07-18T20:37:27.787Z",
-		"size": 1910050,
-		"path": "../public/images/criativo/luxo.png"
-	},
-	"/images/criativo/neon.png": {
-		"type": "image/png",
-		"etag": "\"172aa9-Si8C30hFc+gakqJqiAxNx7qchoE\"",
-		"mtime": "2026-07-18T20:19:09.504Z",
-		"size": 1518249,
-		"path": "../public/images/criativo/neon.png"
-	},
-	"/images/home/avatar/av3.png": {
-		"type": "image/png",
-		"etag": "\"128e4e-Td/HtX4ZuCA7DCOAa19E2LNbfSY\"",
-		"mtime": "2026-07-18T21:06:14.454Z",
-		"size": 1216078,
-		"path": "../public/images/home/avatar/av3.png"
-	},
-	"/images/criativo/praia.png": {
-		"type": "image/png",
-		"etag": "\"243c3e-XYI+rwau1RzoqQrh9i/zJda+AsY\"",
-		"mtime": "2026-07-18T19:46:43.259Z",
-		"size": 2374718,
-		"path": "../public/images/criativo/praia.png"
-	},
-	"/images/home/avatar/av2.png": {
-		"type": "image/png",
-		"etag": "\"1a0dc0-nTwaItmI1W1fbTk30ZwcQBHR3qA\"",
-		"mtime": "2026-07-18T21:06:08.551Z",
-		"size": 1707456,
-		"path": "../public/images/home/avatar/av2.png"
-	},
-	"/images/home/avatar/av4.png": {
-		"type": "image/png",
-		"etag": "\"1b843b-1zeOdUl2UmNKsfai/yGljUxzGgM\"",
-		"mtime": "2026-07-18T21:06:23.488Z",
-		"size": 1803323,
-		"path": "../public/images/home/avatar/av4.png"
-	},
-	"/images/home/avatar/av5.png": {
-		"type": "image/png",
-		"etag": "\"1e7339-BCD95k9PM12xmWXUo2v2Li2amDc\"",
-		"mtime": "2026-07-18T21:08:00.879Z",
-		"size": 1995577,
-		"path": "../public/images/home/avatar/av5.png"
-	},
-	"/images/home/video/vd1.png": {
-		"type": "image/png",
-		"etag": "\"1e14aa-fP4pEzX8L0XznRIRSV9xWizvKpk\"",
-		"mtime": "2026-07-18T21:20:18.881Z",
-		"size": 1971370,
-		"path": "../public/images/home/video/vd1.png"
 	},
 	"/images/home/video/vd4.png": {
 		"type": "image/png",
@@ -750,12 +730,26 @@ var public_assets_data_default = {
 		"size": 1527103,
 		"path": "../public/images/home/video/vd4.png"
 	},
-	"/images/home/avatar/av6.png": {
+	"/images/home/video/vd5.png": {
 		"type": "image/png",
-		"etag": "\"1a8892-UzPYXKrl6xrFdbxnGjKGi53J7bQ\"",
-		"mtime": "2026-07-18T21:08:14.496Z",
-		"size": 1738898,
-		"path": "../public/images/home/avatar/av6.png"
+		"etag": "\"15dd27-b6dPI+gN3Sv2MPWg5V/u5wpza5U\"",
+		"mtime": "2026-07-18T21:21:00.759Z",
+		"size": 1432871,
+		"path": "../public/images/home/video/vd5.png"
+	},
+	"/images/products/p9.png": {
+		"type": "image/png",
+		"etag": "\"19050d-ZjOoEjHF8U+SkpoPDDKjYIFGu0A\"",
+		"mtime": "2026-07-18T08:19:44.000Z",
+		"size": 1639693,
+		"path": "../public/images/products/p9.png"
+	},
+	"/images/home/video/vd1.png": {
+		"type": "image/png",
+		"etag": "\"1e14aa-fP4pEzX8L0XznRIRSV9xWizvKpk\"",
+		"mtime": "2026-07-18T21:20:18.881Z",
+		"size": 1971370,
+		"path": "../public/images/home/video/vd1.png"
 	},
 	"/images/home/video/vd2.png": {
 		"type": "image/png",
@@ -764,47 +758,26 @@ var public_assets_data_default = {
 		"size": 2025667,
 		"path": "../public/images/home/video/vd2.png"
 	},
-	"/images/home/avatar/av1.png": {
+	"/images/home/video/vd6.png": {
 		"type": "image/png",
-		"etag": "\"26e25a-dakN6JrSkBoy8z/jx5DbYa7mGMI\"",
-		"mtime": "2026-07-18T21:05:54.272Z",
-		"size": 2548314,
-		"path": "../public/images/home/avatar/av1.png"
+		"etag": "\"192922-BZ7ajWr0zc5AJQ6eeR9MLjf0cUM\"",
+		"mtime": "2026-07-18T21:21:17.769Z",
+		"size": 1648930,
+		"path": "../public/images/home/video/vd6.png"
 	},
-	"/images/criativo/vibrante.png": {
+	"/images/home/avatar/av3.png": {
 		"type": "image/png",
-		"etag": "\"239871-UR0sM9yOt2mmEighZmh/A0Y0a0M\"",
-		"mtime": "2026-07-18T20:37:33.981Z",
-		"size": 2332785,
-		"path": "../public/images/criativo/vibrante.png"
+		"etag": "\"128e4e-Td/HtX4ZuCA7DCOAa19E2LNbfSY\"",
+		"mtime": "2026-07-18T21:06:14.454Z",
+		"size": 1216078,
+		"path": "../public/images/home/avatar/av3.png"
 	},
-	"/images/criativo/rua.png": {
+	"/images/home/avatar/av2.png": {
 		"type": "image/png",
-		"etag": "\"2a5e5b-en20U2AXLLj72lVlYYaUC7BMzpw\"",
-		"mtime": "2026-07-18T19:46:36.554Z",
-		"size": 2776667,
-		"path": "../public/images/criativo/rua.png"
-	},
-	"/images/criativo/natureza.png": {
-		"type": "image/png",
-		"etag": "\"2c1f15-BkpDxryq0aFIywqmoUylBg4YkqY\"",
-		"mtime": "2026-07-18T19:46:57.927Z",
-		"size": 2891541,
-		"path": "../public/images/criativo/natureza.png"
-	},
-	"/images/home/video/vd5.png": {
-		"type": "image/png",
-		"etag": "\"15dd27-b6dPI+gN3Sv2MPWg5V/u5wpza5U\"",
-		"mtime": "2026-07-18T21:21:00.759Z",
-		"size": 1432871,
-		"path": "../public/images/home/video/vd5.png"
-	},
-	"/images/home/roteiro/ro1.png": {
-		"type": "image/png",
-		"etag": "\"146cbe-2O8b3YFbCLfe19frpqSWafKeJ+w\"",
-		"mtime": "2026-07-18T21:16:13.780Z",
-		"size": 1338558,
-		"path": "../public/images/home/roteiro/ro1.png"
+		"etag": "\"1a0dc0-nTwaItmI1W1fbTk30ZwcQBHR3qA\"",
+		"mtime": "2026-07-18T21:06:08.551Z",
+		"size": 1707456,
+		"path": "../public/images/home/avatar/av2.png"
 	},
 	"/images/home/video/vd3.png": {
 		"type": "image/png",
@@ -813,12 +786,75 @@ var public_assets_data_default = {
 		"size": 2287063,
 		"path": "../public/images/home/video/vd3.png"
 	},
-	"/images/home/video/vd6.png": {
+	"/images/home/avatar/av1.png": {
 		"type": "image/png",
-		"etag": "\"192922-BZ7ajWr0zc5AJQ6eeR9MLjf0cUM\"",
-		"mtime": "2026-07-18T21:21:17.769Z",
-		"size": 1648930,
-		"path": "../public/images/home/video/vd6.png"
+		"etag": "\"26e25a-dakN6JrSkBoy8z/jx5DbYa7mGMI\"",
+		"mtime": "2026-07-18T21:05:54.272Z",
+		"size": 2548314,
+		"path": "../public/images/home/avatar/av1.png"
+	},
+	"/images/home/criativo/im2.png": {
+		"type": "image/png",
+		"etag": "\"156dc0-dwofCFPZN/Fk1Dh1HEbVRD56s3g\"",
+		"mtime": "2026-07-18T21:12:40.081Z",
+		"size": 1404352,
+		"path": "../public/images/home/criativo/im2.png"
+	},
+	"/images/home/avatar/av6.png": {
+		"type": "image/png",
+		"etag": "\"1a8892-UzPYXKrl6xrFdbxnGjKGi53J7bQ\"",
+		"mtime": "2026-07-18T21:08:14.496Z",
+		"size": 1738898,
+		"path": "../public/images/home/avatar/av6.png"
+	},
+	"/images/home/avatar/av5.png": {
+		"type": "image/png",
+		"etag": "\"1e7339-BCD95k9PM12xmWXUo2v2Li2amDc\"",
+		"mtime": "2026-07-18T21:08:00.879Z",
+		"size": 1995577,
+		"path": "../public/images/home/avatar/av5.png"
+	},
+	"/images/home/avatar/av4.png": {
+		"type": "image/png",
+		"etag": "\"1b843b-1zeOdUl2UmNKsfai/yGljUxzGgM\"",
+		"mtime": "2026-07-18T21:06:23.488Z",
+		"size": 1803323,
+		"path": "../public/images/home/avatar/av4.png"
+	},
+	"/images/home/criativo/im1.png": {
+		"type": "image/png",
+		"etag": "\"1a8892-UzPYXKrl6xrFdbxnGjKGi53J7bQ\"",
+		"mtime": "2026-07-18T21:08:14.496Z",
+		"size": 1738898,
+		"path": "../public/images/home/criativo/im1.png"
+	},
+	"/images/home/criativo/im3.png": {
+		"type": "image/png",
+		"etag": "\"17a520-OpG8iQTyigm8ohg3dx8yMH12+UE\"",
+		"mtime": "2026-07-18T21:12:49.964Z",
+		"size": 1549600,
+		"path": "../public/images/home/criativo/im3.png"
+	},
+	"/images/home/criativo/im5.png": {
+		"type": "image/png",
+		"etag": "\"153f3b-iz+bvTOwESUbyAyvmf5RZJTIf2g\"",
+		"mtime": "2026-07-18T21:13:03.953Z",
+		"size": 1392443,
+		"path": "../public/images/home/criativo/im5.png"
+	},
+	"/images/home/criativo/im4.png": {
+		"type": "image/png",
+		"etag": "\"144e27-a/M9n+DywEvMkaHC2xcFkBeJCeI\"",
+		"mtime": "2026-07-18T21:13:14.268Z",
+		"size": 1330727,
+		"path": "../public/images/home/criativo/im4.png"
+	},
+	"/images/home/roteiro/ro1.png": {
+		"type": "image/png",
+		"etag": "\"146cbe-2O8b3YFbCLfe19frpqSWafKeJ+w\"",
+		"mtime": "2026-07-18T21:16:13.780Z",
+		"size": 1338558,
+		"path": "../public/images/home/roteiro/ro1.png"
 	},
 	"/images/home/roteiro/ro2.png": {
 		"type": "image/png",
@@ -834,33 +870,19 @@ var public_assets_data_default = {
 		"size": 1404352,
 		"path": "../public/images/home/roteiro/ro3.png"
 	},
+	"/images/home/criativo/im6.png": {
+		"type": "image/png",
+		"etag": "\"1e263f-3Q8bxNU7oipgYkzsUoCglp0Hu2s\"",
+		"mtime": "2026-07-18T21:13:39.810Z",
+		"size": 1975871,
+		"path": "../public/images/home/criativo/im6.png"
+	},
 	"/images/home/roteiro/ro6.png": {
 		"type": "image/png",
 		"etag": "\"17a520-OpG8iQTyigm8ohg3dx8yMH12+UE\"",
 		"mtime": "2026-07-18T21:16:19.319Z",
 		"size": 1549600,
 		"path": "../public/images/home/roteiro/ro6.png"
-	},
-	"/images/home/criativo/im2.png": {
-		"type": "image/png",
-		"etag": "\"156dc0-dwofCFPZN/Fk1Dh1HEbVRD56s3g\"",
-		"mtime": "2026-07-18T21:12:40.081Z",
-		"size": 1404352,
-		"path": "../public/images/home/criativo/im2.png"
-	},
-	"/images/home/criativo/im3.png": {
-		"type": "image/png",
-		"etag": "\"17a520-OpG8iQTyigm8ohg3dx8yMH12+UE\"",
-		"mtime": "2026-07-18T21:12:49.964Z",
-		"size": 1549600,
-		"path": "../public/images/home/criativo/im3.png"
-	},
-	"/images/home/criativo/im1.png": {
-		"type": "image/png",
-		"etag": "\"1a8892-UzPYXKrl6xrFdbxnGjKGi53J7bQ\"",
-		"mtime": "2026-07-18T21:08:14.496Z",
-		"size": 1738898,
-		"path": "../public/images/home/criativo/im1.png"
 	},
 	"/images/home/roteiro/ro4.png": {
 		"type": "image/png",
@@ -875,27 +897,6 @@ var public_assets_data_default = {
 		"mtime": "2026-07-18T21:17:18.531Z",
 		"size": 1975871,
 		"path": "../public/images/home/roteiro/ro5.png"
-	},
-	"/images/home/criativo/im4.png": {
-		"type": "image/png",
-		"etag": "\"144e27-a/M9n+DywEvMkaHC2xcFkBeJCeI\"",
-		"mtime": "2026-07-18T21:13:14.268Z",
-		"size": 1330727,
-		"path": "../public/images/home/criativo/im4.png"
-	},
-	"/images/home/criativo/im5.png": {
-		"type": "image/png",
-		"etag": "\"153f3b-iz+bvTOwESUbyAyvmf5RZJTIf2g\"",
-		"mtime": "2026-07-18T21:13:03.953Z",
-		"size": 1392443,
-		"path": "../public/images/home/criativo/im5.png"
-	},
-	"/images/home/criativo/im6.png": {
-		"type": "image/png",
-		"etag": "\"1e263f-3Q8bxNU7oipgYkzsUoCglp0Hu2s\"",
-		"mtime": "2026-07-18T21:13:39.810Z",
-		"size": 1975871,
-		"path": "../public/images/home/criativo/im6.png"
 	}
 };
 //#endregion

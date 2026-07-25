@@ -1,7 +1,8 @@
 import { a as __toESM } from "../_runtime.mjs";
 import { t as motion } from "../_libs/framer-motion.mjs";
 import { t as getUser } from "./auth-DB_SS4Yf.mjs";
-import { I as require_jsx_runtime, L as require_react, g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
+import { g as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { B as ArrowRight, D as Image, L as Clapperboard, M as FileText, R as CircleUserRound, _ as Play, d as ShieldCheck, h as Rocket, o as Trophy, r as WandSparkles, s as TrendingUp, t as Zap, u as Sparkles, v as Percent, y as Package } from "../_libs/lucide-react.mjs";
 import { n as PRODUCTS } from "./products-Dpx7-EPs.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/dashboard-ChSDP5HX.js

@@ -1,5 +1,5 @@
 import { t as supabase } from "./supabase-D5IcfJA8.mjs";
-import { I as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/teste-supabase-YEyiRt_a.js
 var import_jsx_runtime = require_jsx_runtime();
 function TesteSupabase() {

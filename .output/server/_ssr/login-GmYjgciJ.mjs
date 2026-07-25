@@ -1,6 +1,7 @@
 import { a as __toESM } from "../_runtime.mjs";
 import { n as signIn } from "./auth-DB_SS4Yf.mjs";
-import { I as require_jsx_runtime, L as require_react, g as Link, v as useNavigate } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
+import { g as Link, v as useNavigate } from "../_libs/@tanstack/react-router+[...].mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/login-GmYjgciJ.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();

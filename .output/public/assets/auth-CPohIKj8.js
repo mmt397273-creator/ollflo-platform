@@ -1,1 +1,0 @@
-import{t as e}from"./supabase-DehZDRCz.js";async function t(t,n){return await e.auth.signUp({email:t,password:n})}async function n(t,n){return await e.auth.signInWithPassword({email:t,password:n})}async function r(){return await e.auth.signOut()}async function i(){let{data:{session:t}}=await e.auth.getSession();return t?.user??null}export{t as i,n,r,i as t};

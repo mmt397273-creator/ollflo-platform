@@ -1,5 +1,5 @@
 import { a as __toESM } from "../_runtime.mjs";
-import { I as require_jsx_runtime, L as require_react } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { F as Copy, N as ExternalLink, z as Check } from "../_libs/lucide-react.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/PromptResult-CIDz4td5.js

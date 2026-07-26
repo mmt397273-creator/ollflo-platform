@@ -79,7 +79,192 @@ function CreateAvatarPage() {
       toast.error("Preencha todas as opções");
       return;
     }
-    const p = `Ultra-realistic photograph of a ${state.age?.toLowerCase()} ${state.sex?.toLowerCase()} with ${state.skin?.toLowerCase()} skin tone, ${state.eyes?.toLowerCase()} eyes, and ${state.hairLength?.toLowerCase()} ${state.hairStyle?.toLowerCase()} ${state.hairColor?.toLowerCase()} hair. Expression: ${state.expression?.toLowerCase()}. Wearing ${state.outfit?.toLowerCase()} outfit styled with attention to detail. Cinematic studio lighting with softbox key light and subtle rim light, shallow depth of field, 85mm lens equivalent, photo-real skin texture with natural pores, sharp focus on eyes. Editorial color grading, hyper-detailed, 8K quality — designed to be used as a consistent AI avatar for commercial content.`;
+    const p = `RAW unedited DSLR photograph of a real human.
+
+CHARACTER (must NEVER change):
+
+• ${state.age?.toLowerCase()} ${state.sex?.toLowerCase()}
+• ${state.skin?.toLowerCase()} skin tone
+• ${state.eyes?.toLowerCase()} eyes
+• ${state.hairLength?.toLowerCase()} ${state.hairStyle?.toLowerCase()} ${state.hairColor?.toLowerCase()} hair
+• Wearing ${state.outfit?.toLowerCase()} clothing
+• Facial expression: ${state.expression?.toLowerCase()}
+
+IMPORTANT:
+
+This must be the SAME person every time.
+
+Never change:
+
+- facial structure
+- eye color
+- nose
+- mouth
+- hairstyle
+- hair color
+- age
+- skin tone
+- body proportions
+
+Generate exactly the same identity in future generations.
+
+PHOTO STYLE:
+
+RAW Canon EOS R5 photograph.
+
+Canon RF 85mm f/1.2L lens.
+
+ISO 100.
+
+Natural daylight.
+
+Professional photographer.
+
+Luxury fashion campaign.
+
+85mm RF Lens
+
+f/1.8
+
+Golden hour natural sunlight.
+
+Warm sunlight coming through a large window.
+
+Soft warm ambient light.
+
+Natural light bouncing across the face.
+
+Subtle warm orange tones.
+
+Canon color science.
+
+Luxury editorial fashion photography.
+
+High-end commercial campaign.
+
+Magazine cover quality.
+
+No flash.
+
+Warm cinematic color grading.
+
+Kodak Portra 400 color palette.
+
+Rich natural colors.
+
+Balanced contrast.
+
+Deep blacks.
+
+Soft highlights.
+
+True-to-life white balance.
+
+No cold tones.
+
+No washed-out colors.
+
+Photorealistic human skin.
+
+Visible skin pores.
+
+Natural skin translucency.
+
+Healthy skin complexion.
+
+Subtle skin redness around cheeks and nose.
+
+Tiny freckles if natural.
+
+Micro skin imperfections.
+
+Realistic blood circulation under the skin.
+
+Natural facial texture.
+
+Authentic skin color variation.
+
+Natural facial asymmetry
+
+Individual hair strands
+
+Natural eyebrows
+
+Natural eyelashes
+
+Natural lips
+
+Natural teeth
+
+Realistic eyes with authentic reflections
+
+Natural skin texture
+
+Soft realistic shadows
+
+Shallow depth of field
+
+Soft blurred premium interior background.
+
+Warm ambient lighting.
+
+Natural background bokeh.
+
+Luxury lifestyle atmosphere.
+
+High-end residential environment.
+
+Warm reflected light.
+
+Sharp focus on the eyes
+
+No beauty filter
+
+No glamour retouch
+
+No oversmoothing
+
+No plastic skin
+
+No AI look
+
+No CGI
+
+No illustration
+
+No digital art
+
+No painting
+
+No anime
+
+No cartoon
+
+No 3D render
+
+Looks like it was photographed by a professional photographer.
+
+No AI generated appearance.
+
+No synthetic face.
+
+No overprocessed skin.
+
+Natural imperfections preserved.
+
+Human identity consistency.
+
+Premium luxury photography.
+
+Looks exactly like a real professional photograph.
+
+Impossible to distinguish from a real human.
+
+Commercial advertising quality.
+
+8K.
+`;
+
     setPrompt(p);
     const avatar = {
       sex: state.sex!,

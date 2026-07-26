@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import { getUser } from "../auth/auth";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import {
+  createFileRoute,
+  Link,
+  useNavigate,
+} from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import {
   Package,
@@ -134,11 +138,24 @@ const SECTIONS = [
 ];
 
 function DashboardPage() {
+  const navigate = useNavigate();
+  
   const [user, setUser] = useState<any>(null);
 
   useEffect(() => {
-    getUser().then(setUser);
-  }, []);
+  async function checkUser() {
+    const currentUser = await getUser();
+
+    if (!currentUser) {
+      navigate({ to: "/login" });
+      return;
+    }
+
+    setUser(currentUser);
+  }
+
+  checkUser();
+}, [navigate]);
 
   return (
     <div className="space-y-28">
